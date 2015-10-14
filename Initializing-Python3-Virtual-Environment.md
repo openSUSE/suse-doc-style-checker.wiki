@@ -17,8 +17,4 @@ To test SDSC, do the following:
 
         $ pip install -r test_requirements.txt
 
-1. Run the test suite:
-
-        $ py.test test
-
-1. To make the environment inactive, run `deactivate`.
+Now you can work within the virtual environment. To make the environment inactive, run `deactivate`.
