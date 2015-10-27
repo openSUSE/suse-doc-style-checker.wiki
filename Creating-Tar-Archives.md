@@ -14,4 +14,4 @@ $ ./setup.py sdist
 
 You can find the archive in the `dist/` subdirectory. The formats that are created can be influenced by adapting the `[sdist]` section in the file `setup.cfg`.
 
-
+The content of files which belong to this archive is influenced by the `MANIFEST.in` file, see https://packaging.python.org/en/latest/distributing/#manifest-in
