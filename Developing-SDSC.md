@@ -16,12 +16,12 @@ $ tox -e 3.4
   If you want to run only a specific test (file), you can use this syntax:
 
   ```
-$ tox -e PYTHON_VERSION -- py.test [PYTEST_OPTIONS] tests/TESTFILE.py[::TEST_FUNCTION]
+$ tox -e PYTHON_VERSION -- [PYTEST_OPTIONS] tests/TESTFILE.py[::TEST_FUNCTION]
 ```
 
   For example, the following line executes only the `test_main()` function inside the file `tests/test_sdsc.py`:
   ```
-$ tox -e 3.4 -- py.test -v tests/test_sdsc.py::test_main
+$ tox -e 3.4 --  -v tests/test_sdsc.py::test_main
 ```
 
 1. Commit and publish/push
