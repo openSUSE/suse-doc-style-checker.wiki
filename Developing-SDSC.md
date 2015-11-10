@@ -7,7 +7,7 @@ In order to work on SDSC, use the following steps:
 $ ./setup.py develop
 ```
 
-1. Work as usual (commit, add, remove, ...)
+1. Work as usual.
 
 1. Run your testcase (for example, only for Python 3.4):
    ```
@@ -21,5 +21,7 @@ $ tox -e PYTHON_VERSION -- py.test [PYTEST_OPTIONS] tests/TESTFILE.py[::TEST_FUN
 
   For example, the following line executes only the `test_main()` function inside the file `tests/test_sdsc.py`:
   ```
+
+1. Commit and publish/push
 $ tox -e 3.4 -- py.test -v tests/test_sdsc.py::test_main
 ```
