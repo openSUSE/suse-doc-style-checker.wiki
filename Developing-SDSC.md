@@ -9,7 +9,7 @@ $ ./setup.py develop
 
 1. Work as usual.
 
-1. Run your testcase (for example, only for Python 3.4):
+1. Run the testcases (for example, only for Python 3.4):
    ```
 $ tox -e 3.4
 ```
