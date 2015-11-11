@@ -9,6 +9,8 @@ $ ./setup.py develop
 
 1. Work as usual.
 
+   a. In case you need to add or remove files from your distribution, use the `MANIFEST.in` file.
+
 1. Run the testcases (for example, only for Python 3.4):
    ```
 $ tox -e 3.4
