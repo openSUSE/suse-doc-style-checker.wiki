@@ -1,6 +1,6 @@
 When working on SDSC, run testcases like this:
 
-1. Create a Python 3 virtual environment as described in [[Initializing-Python3-Virtual-Environment]].
+1. Create a Python 3 virtual environment as described in [[Initializing-the-Python-3-Virtual-Environment]].
 
 1. Install the package in development mode:
     ```
