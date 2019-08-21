@@ -1,4 +1,4 @@
-To create a TAR archive for distribution
+To create a TAR archive for distribution, do:
 
 1. Set up a Python virtual environment as described in [Initializing-Python3-Virtual-Environment](https://github.com/openSUSE/suse-doc-style-checker/wiki/Initializing-Python3-Virtual-Environmen).
 
