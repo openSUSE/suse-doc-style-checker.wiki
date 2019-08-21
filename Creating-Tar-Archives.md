@@ -1,16 +1,16 @@
 Creating a tar archive is easy:
 
-1. Set up a Python virtual environment as described in [Initializing-Python3-Virtual-Environment](https://github.com/sknorr/suse-doc-style-checker/wiki/Initializing-Python3-Virtual-Environmen).
+1. Set up a Python virtual environment as described in [Initializing-Python3-Virtual-Environment](https://github.com/openSUSE/suse-doc-style-checker/wiki/Initializing-Python3-Virtual-Environmen).
 
 2. Activate the environment:
    ```
-$ source env/bin/activate
-```
+   $ source env/bin/activate
+   ```
 
 3. Create the archive:
    ```
-$ ./setup.py sdist
-```
+   $ ./setup.py sdist
+   ```
 
 You can find the archive in the `dist/` subdirectory. The formats that are created can be influenced by adapting the `[sdist]` section in the file `setup.cfg`.
 
